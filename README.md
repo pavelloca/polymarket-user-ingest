@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Polymarket User Ingest banner" width="100%">
+</p>
+
 # Polymarket User Ingest
 
 Stream public Polymarket user activity into ClickHouse with reliable pagination,
